@@ -18,19 +18,19 @@ Computer Science student at **Addis Ababa University**, focused on **backend eng
 **Backend & Languages**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,ts,js,python" alt="Node.js, Express, TypeScript, JavaScript, Python" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,ts,js" alt="Node.js, Express, TypeScript, JavaScript" />
 </p>
 
 **Databases & Tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,sqlite,git,github,linux,vscode" alt="PostgreSQL, SQLite, Git, GitHub, Linux, VS Code" />
+  <img src="https://skillicons.dev/icons?i=postgres,git,github,vscode" alt="PostgreSQL,Git, GitHub, VS Code" />
 </p>
 
 **Frontend**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,ts,tailwind,html,css" alt="React, TypeScript, Tailwind CSS, HTML, CSS" />
+  <img src="https://skillicons.dev/icons?i=react,ts,tailwind" alt="React, TypeScript, Tailwind CSS" />
 </p>
 
 ## Selected Projects
