@@ -1,6 +1,6 @@
  <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:0891B2&height=190&section=header&text=Yohannes%20Asnake&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Backend%20Engineering%20%7C%20Application%20Security&descAlignY=60&descSize=17" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:0891B2&height=190&section=header&text=Yohannes%20Asnake&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Backend%20Engineer" />
 
 <a href="https://www.linkedin.com/in/yohannes-asnake-378031388"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/JoeAsn"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
